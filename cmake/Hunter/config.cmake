@@ -7,7 +7,7 @@ hunter_config(
 elseif(MINGW)
 hunter_config(
     SDL2
-    VERSION 2.0.12-p0
+    VERSION 2.30.2
     CMAKE_ARGS "DIRECTX=NO"
 )
 endif()
