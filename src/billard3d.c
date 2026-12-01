@@ -2039,7 +2039,7 @@ void save_config(void)
              break;
 #ifndef WETAB
         case OPT_GEOMETRY: 
-             sprintf(str,"%dx%d",win_width,win_height);
+             sprintf(str,"%dx%d",native_width,native_height);
              write_rc(f,opt,str);
              break;
         case OPT_FULLSCREEN:

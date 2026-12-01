@@ -316,6 +316,10 @@ void sys_create_display(int width,int height,int _fullscreen)
 
   fullscreen = _fullscreen;
 
+#ifdef USE_WIN
+  SDL_SetHint(SDL_HINT_WINDOWS_DPI_AWARENESS, "permonitorv2");
+#endif
+
 // TODO: GLES 2.0
 #ifdef __MOBILE__
   setenv("LIBGL_ES", "1", 1);
